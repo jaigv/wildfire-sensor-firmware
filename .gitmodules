@@ -1,0 +1,6 @@
+[submodule "lib/BME68x_SensorAPI"]
+	path = lib/BME68x_SensorAPI
+	url = git@github.com:boschsensortec/BME68x_SensorAPI.git
+[submodule "lib/sx126x_driver"]
+	path = lib/sx126x_driver
+	url = git@github.com:Lora-net/sx126x_driver.git
